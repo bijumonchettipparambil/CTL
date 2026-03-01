@@ -1,0 +1,8 @@
+ctl
+tags
+*.o
+*.d
+app/*.o
+app/*.d
+source/*.o
+source/*.d
